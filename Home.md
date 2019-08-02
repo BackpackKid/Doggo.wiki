@@ -5,6 +5,8 @@ I called it Doggo because with it you can convert human years into dog years. wh
 
 v.1.5.0 will bring a tutorial feature.
 
+v.1.7.0 will bring cleaner tutorial layout.
+
 v.2.0.0 will bring features like dog years to human years and writing sentences or conversations.
 
 i was taught this by Codecademy.
@@ -13,4 +15,4 @@ i was taught this by Codecademy.
 
 > -so easy to use! by Rolling Bones
 
-v2 is the last update :(
+v.2.0.0 is the last update :(
